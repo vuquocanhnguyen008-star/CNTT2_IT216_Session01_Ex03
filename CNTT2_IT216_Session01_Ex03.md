@@ -12,8 +12,7 @@
 Ở tình huống C, khách đã làm đúng phần lý do nên lỗi chỉ nằm ở độ dài nhận xét. Nhận xét vượt 215 − 200 = **15 ký tự**.
 
 ## Bước 2: User flow ngắn 
-![Uploading image.png…]()
-
+<img width="583" height="600" alt="image" src="https://github.com/user-attachments/assets/a56ff442-6f8c-4f10-91a4-680b152db6ea" />
 
 ## Bước 3: Wireframe màn hình Đánh giá (đen, trắng, xám, chữ tiếng Việt)
 
